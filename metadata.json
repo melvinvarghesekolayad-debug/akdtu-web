@@ -1,0 +1,6 @@
+{
+  "name": "AKDTU - All Kerala Dish Trackers Trade Union",
+  "description": "Verified Kerala technician directory, Digital Union ID portal, service booking, and trade union administration for All Kerala Dish Trackers Trade Union (AKDTU).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
